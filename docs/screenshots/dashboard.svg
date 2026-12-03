@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#eef1f6"/>
+<rect x="0" y="0" width="1440" height="96" rx="0" fill="#ffffff"/>
+<circle cx="40" cy="48" r="14" fill="#14532d"/>
+<text x="68" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Velvetgate</text>
+<text x="68" y="68" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payroll Professional</text>
+<text x="1400" y="54" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Paris · EUR</text>
+<text x="36" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">ACTIVE</text>
+<text x="328" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">3</text>
+<rect x="28" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="50" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Elena Moreau</text>
+<text x="50" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Pay period</text>
+<text x="50" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,106</text>
+<text x="50" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="28" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Jonas Costa</text>
+<text x="50" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="50" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,130</text>
+<text x="50" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="28" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Ines Moreau</text>
+<text x="50" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Money record</text>
+<text x="50" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,154</text>
+<text x="50" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="28" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hugo Costa</text>
+<text x="50" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Person</text>
+<text x="50" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,178</text>
+<text x="50" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<text x="388" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">WAITING</text>
+<text x="680" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">4</text>
+<rect x="380" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="402" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Greta Moreau</text>
+<text x="402" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="402" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,117</text>
+<text x="402" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="380" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Luca Costa</text>
+<text x="402" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Money record</text>
+<text x="402" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,141</text>
+<text x="402" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="380" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Freya Moreau</text>
+<text x="402" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Person</text>
+<text x="402" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,165</text>
+<text x="402" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="380" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mateo Costa</text>
+<text x="402" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Supplier</text>
+<text x="402" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,189</text>
+<text x="402" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<text x="740" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">BILLED</text>
+<text x="1032" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">5</text>
+<rect x="732" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="754" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Clara Moreau</text>
+<text x="754" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Money record</text>
+<text x="754" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,128</text>
+<text x="754" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="732" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Soren Costa</text>
+<text x="754" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Person</text>
+<text x="754" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,152</text>
+<text x="754" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="732" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Petra Moreau</text>
+<text x="754" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Supplier</text>
+<text x="754" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,176</text>
+<text x="754" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="732" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Nolan Costa</text>
+<text x="754" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="754" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,200</text>
+<text x="754" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<text x="1092" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">FILED</text>
+<text x="1384" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">6</text>
+<rect x="1084" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="1106" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Elena Moreau</text>
+<text x="1106" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Person</text>
+<text x="1106" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,139</text>
+<text x="1106" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="1084" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Jonas Costa</text>
+<text x="1106" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Supplier</text>
+<text x="1106" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,163</text>
+<text x="1106" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="1084" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Ines Moreau</text>
+<text x="1106" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Owner</text>
+<text x="1106" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,187</text>
+<text x="1106" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+<rect x="1084" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hugo Costa</text>
+<text x="1106" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Pay period</text>
+<text x="1106" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">€2,211</text>
+<text x="1106" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Paris</text>
+</svg>
